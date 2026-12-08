@@ -1,0 +1,11 @@
+version: "3.8"
+
+services:
+  web:
+    image: TU_USUARIO_DOCKERHUB/ci-cd-cuarto-a:latest
+    ports:
+      - "5018:5000"
+    deploy:
+      replicas: 1
+      restart_policy:
+        condition: any
